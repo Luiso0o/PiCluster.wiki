@@ -14,10 +14,10 @@ I've installed from https://clusterctrl.com/
 * [P4](https://dist.8086.net/clusterctrl/bullseye/2023-05-03/2023-05-03-4-bullseye-ClusterCTRL-arm64-lite-p4.zip) - Lite Bullseye image (Zero 2/A3+/CM3/CM4 only) P4.
 
 
-sudo nano /boot/cmdline.txt
+`sudo nano /boot/cmdline.txt`
 add
-cgroup_enable=memory cgroup_memory=1
+`cgroup_enable=memory cgroup_memory=1`
 
-sudo reboot
+`sudo reboot`
 
-sudo snap install microk8s --classic --channel=1.17/stable
+`sudo snap install microk8s --classic --channel=1.17/stable`
