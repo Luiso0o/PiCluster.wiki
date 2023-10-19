@@ -1,5 +1,7 @@
 I've installed from https://clusterctrl.com/
 
+
+All versions 64 bits:
 [CNAT - Lite Controller](https://dist.8086.net/clusterctrl/bullseye/2023-05-03/2023-05-03-4-bullseye-ClusterCTRL-arm64-lite-CNAT.zip) - Lite Bullseye image for the controller (3/3+/4/400).
 
 [P1](https://dist.8086.net/clusterctrl/bullseye/2023-05-03/2023-05-03-4-bullseye-ClusterCTRL-arm64-lite-p1.zip) - Lite Bullseye image (Zero 2/A3+/CM3/CM4 only) P1.
