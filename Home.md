@@ -44,9 +44,15 @@ Channels are made up of a track (or series) and an expected level of stability, 
 Before going further here is a quick intro to the MicroK8s command line:
 
 The start command will start all enabled Kubernetes services: `microk8s.start`
+
 The inspect command will give you the status of services: `microk8s.inspect`
+
 The stop command will stop all Kubernetes services: `microk8s.stop`
+
 You can easily enable Kubernetes add-ons, eg. to enable “kubedns”: `microk8s.enable dns`
+
 To get the status of the cluster: `microk8s.kubectl cluster-info`
+
 MicroK8s is easy to use and comes with plenty of [Kubernetes add-ons](https://microk8s.io/docs/addons) you can enable or disable.
+
 
