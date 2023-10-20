@@ -1,3 +1,5 @@
+<img src="img/clusterhat.png" width="720">
+
 I've installed from https://clusterctrl.com/
 
 
