@@ -1,4 +1,4 @@
-<img src="img/clusterhat.png" width="720">
+<img src="https://github.com/Luiso0o/PiCluster/raw/main/img/clusterhat.png" width="720">
 
 I've installed from https://clusterctrl.com/
 
