@@ -62,7 +62,7 @@ On the chosen one, run the following command:
 
 `sudo microk8s.add-node`
 
-This command will generate a connection string in the form of <master_ip>:<port>/<token>.
+This command will generate a connection string in the form of `<master_ip>:<port>/<token>`.
 
 Adding a node
 Now, you need to run the join command from another Pi you want to add to the cluster:
