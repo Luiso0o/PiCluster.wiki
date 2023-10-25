@@ -11,7 +11,7 @@ we modify the line:
 `dtoverlay=vc4-kms-v3d`
 
 
-`dtoverlay=vc4-kms-v3d,,nohdmi1`
+`dtoverlay=vc4-kms-v3d,nohdmi1`
 
 ## Underclock
 ...
