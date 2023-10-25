@@ -1,17 +1,8 @@
 # Power Consumption
 
-## Disable HDMI
-
-If you're using the Pi without a monitor, you can simple turn off HDMI output like so:
+## Modifying file /boot/config.txt
 
 `vi /boot/config.txt`
-
-we modify the line:
-
-`dtoverlay=vc4-kms-v3d`
-
-
-`#dtoverlay=vc4-kms-v3d`
 
 We add these lines at the end of the file:
 `gpu_mem=16
@@ -28,6 +19,18 @@ We modify the lines:
 
 `#arm_freq=800` to `arm_freq=600`
 
+`dtoverlay=vc4-kms-v3d` to `#dtoverlay=vc4-kms-v3d`
 
-## Underclock
-...
+We modify in the program:
+
+`sudo raspi-config`
+
+6 Advanced Options 
+   A2 GL Driver
+      G1 Legacy
+
+## Disable HDMI
+
+If you're using the Pi without a monitor, you can simple turn off HDMI output like so:
+
+`/usr/bin/tvservice -o`
