@@ -33,6 +33,10 @@ Now save the file in your editor and reboot:
 
 `sudo reboot`
 
+Now we install snapd
+
+`sudo apt install snapd`
+
 Once that’s done we can now Install the MicroK8s snap:
 
 
