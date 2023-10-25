@@ -20,8 +20,11 @@ dtoverlay=disable-wifi`
 
 We modify the lines:
 `dtparam=audio=on` to `dtparam=audio=off`
+
 `camera_auto_detect=1` to `camera_auto_detect=0`
+
 `display_auto_detect=1` to `display_auto_detect=0`
+
 `#arm_freq=800` to `arm_freq=600`
 
 
