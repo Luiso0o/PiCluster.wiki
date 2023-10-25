@@ -19,6 +19,7 @@ dtoverlay=disable-bt
 dtoverlay=disable-wifi`
 
 We modify the lines:
+
 `dtparam=audio=on` to `dtparam=audio=off`
 
 `camera_auto_detect=1` to `camera_auto_detect=0`
