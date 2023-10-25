@@ -26,8 +26,11 @@ We modify in the program:
 `sudo raspi-config`
 
 6 Advanced Options 
+
    A2 GL Driver
+
       G1 Legacy
+
 
 ## Disable HDMI
 
