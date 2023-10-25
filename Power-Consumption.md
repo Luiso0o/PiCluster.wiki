@@ -40,4 +40,4 @@ Then We reboot:
 
 If you're using the Pi without a monitor, you can simple turn off HDMI output like so:
 
-`/usr/bin/tvservice -o`
+`sudo /usr/bin/tvservice -o`
