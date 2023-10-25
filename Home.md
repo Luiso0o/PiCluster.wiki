@@ -49,6 +49,9 @@ Channels are made up of a track (or series) and an expected level of stability, 
 ## Discovering MicroK8s
 Before going further here is a quick intro to the MicroK8s command line:
 
+These commands I need to do before the command:
+`su -`
+
 The start command will start all enabled Kubernetes services: `microk8s.start`
 
 The inspect command will give you the status of services: `microk8s.inspect`
