@@ -6,7 +6,9 @@
 
 We add these lines at the end of the file:
 `gpu_mem=16
+
 dtoverlay=disable-bt
+
 dtoverlay=disable-wifi`
 
 We modify the lines:
