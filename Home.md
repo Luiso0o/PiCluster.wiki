@@ -29,16 +29,15 @@ And add the following options:
 
 `cgroup_enable=memory cgroup_memory=1`
 
-Now save the file in your editor and reboot:
-
-`sudo reboot`
-
 Now we install snapd
 
 `sudo apt install snapd`
 
-Once that’s done we can now Install the MicroK8s snap:
+Now save the file in your editor and reboot:
 
+`sudo reboot`
+
+Once that’s done we can now Install the MicroK8s snap:
 
 `sudo snap install microk8s --classic`
 
