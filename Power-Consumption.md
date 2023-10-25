@@ -41,3 +41,12 @@ Then We reboot:
 If you're using the Pi without a monitor, you can simple turn off HDMI output like so:
 
 `sudo /usr/bin/tvservice -o`
+
+In the raspberry 4:
+
+In the file /boot/config.txt
+
+We modify: `dtoverlay=vc4-kms-v3d` to dtoverlay=vc4-fkms-v3d
+
+then we reboot
+
