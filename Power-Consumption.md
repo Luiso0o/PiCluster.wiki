@@ -25,11 +25,11 @@ We modify in the program:
 
 `sudo raspi-config`
 
-6 Advanced Options 
+6 Advanced Options => A2 GL Driver => G1 Legacy
 
-   A2 GL Driver
+Then We reboot:
 
-      G1 Legacy
+`sudo reboot`
 
 
 ## Disable HDMI
